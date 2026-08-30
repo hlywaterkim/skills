@@ -1,7 +1,7 @@
 {
   "version": 1,
   "createdAt": "2026-08-30T12:09:17.423Z",
-  "updatedAt": "2026-08-30T12:09:20.171Z",
+  "updatedAt": "2026-08-30T12:47:55.270Z",
   "briefPath": ".omx/ultragoal/brief.md",
   "goalsPath": ".omx/ultragoal/goals.json",
   "ledgerPath": ".omx/ultragoal/ledger.jsonl",
@@ -11,31 +11,38 @@
       "id": "G001-ux-skill-implementation",
       "title": "UX skill implementation",
       "objective": "Create the three files under ux-pain-point-audit exactly as specified in the approved PRD and test spec, including the ten extensible principles and all evidence, read-only URL, finding schema, ordering, and unsupported-claim guardrails.",
-      "status": "in_progress",
+      "status": "complete",
       "attempt": 1,
       "createdAt": "2026-08-30T12:09:17.423Z",
-      "updatedAt": "2026-08-30T12:09:20.171Z",
-      "startedAt": "2026-08-30T12:09:20.171Z"
+      "updatedAt": "2026-08-30T12:20:26.143Z",
+      "startedAt": "2026-08-30T12:09:20.171Z",
+      "completedAt": "2026-08-30T12:20:26.143Z",
+      "evidence": "Team implement-the-current-b194f566 completed task-1 and task-2 in separate worktrees and merged the exact six files into leader HEAD. Worker reports pass quick_validate, exact file/reference counts, metadata, reference links, contract assertions, forbidden-token scans, and git diff --check. Ultragoal artifacts .omx/ultragoal/goals.json and .omx/ultragoal/ledger.jsonl record this G001-ux-skill-implementation checkpoint."
     },
     {
       "id": "G002-persona-skill-implementation",
       "title": "Persona skill implementation",
       "objective": "Create the three files under persona-interview-simulator exactly as specified in the approved PRD and test spec, including one-question generation, provenance, confirmation, roster gate, explicit selection, comparison opt-in, and simulation evidence boundaries.",
-      "status": "pending",
-      "attempt": 0,
+      "status": "complete",
+      "attempt": 1,
       "createdAt": "2026-08-30T12:09:17.423Z",
-      "updatedAt": "2026-08-30T12:09:17.423Z"
+      "updatedAt": "2026-08-30T12:20:43.436Z",
+      "startedAt": "2026-08-30T12:20:30.203Z",
+      "completedAt": "2026-08-30T12:20:43.436Z",
+      "evidence": "Team implement-the-current-b194f566 completed task-2 in its isolated persona worktree and integrated persona-interview-simulator/SKILL.md, agents/openai.yaml, and references/protocols.md into leader HEAD. Worker evidence reports structural validator PASS, persona contract assertions PASS, metadata/reference checks PASS, TODO/placeholder and cross-skill dependency scans PASS, and git diff --check PASS. Ultragoal artifacts .omx/ultragoal/goals.json and .omx/ultragoal/ledger.jsonl record this G002-persona-skill-implementation checkpoint."
     },
     {
       "id": "G003-integrated-verification",
       "title": "Integrated verification",
       "objective": "After both implementation lanes finish, run every structural command and the manual scenario matrix from the test spec, inspect independence and metadata/reference integrity, and report evidence or gaps without adding repository files.",
-      "status": "pending",
-      "attempt": 0,
+      "status": "complete",
+      "attempt": 1,
       "createdAt": "2026-08-30T12:09:17.423Z",
-      "updatedAt": "2026-08-30T12:09:17.423Z"
+      "updatedAt": "2026-08-30T12:47:55.270Z",
+      "startedAt": "2026-08-30T12:47:13.725Z",
+      "evidence": "Final Team and leader verification for G003-integrated-verification completed. Team implement-the-current-b194f566 had 3 completed tasks and 0 failed tasks, integrated the exact six independent skill files, and shut down cleanly. Post-cleaner verification passed both quick_validate.py runs with PyYAML==6.0.3, metadata parsing and implicit/no-dependency checks, exact file/reference counts, P01-P10, UX-03 screenshot-only evidence naming, generated persona IDs, one-question simulation, roster/selection/comparison gates, untrusted artifact boundaries, cross-skill scan, TODO scan, and git diff --check. Final .omx/ultragoal/quality-gate.json contains ai-slop-cleaner passed, verification passed, independent code-reviewer APPROVE with 0 issues, architect CLEAR, and five proved architecture invariants. Ultragoal artifacts .omx/ultragoal/goals.json and .omx/ultragoal/ledger.jsonl record this G003-integrated-verification checkpoint.",
+      "completedAt": "2026-08-30T12:47:55.270Z"
     }
   ],
-  "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail.",
-  "activeGoalId": "G001-ux-skill-implementation"
+  "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail."
 }

@@ -1,3 +1,4 @@
-display_name: Persona Interview Simulator
-short_description: Generate grounded personas and labeled simulations
-default_prompt: Use $persona-interview-simulator to generate or simulate a grounded persona.
+interface:
+  display_name: "Persona Interview Simulator"
+  short_description: "Generate grounded personas and labeled simulations"
+  default_prompt: "Use $persona-interview-simulator to generate or simulate a grounded persona."

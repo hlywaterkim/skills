@@ -1,19 +1,13 @@
 {
   "version": 1,
-  "active": true,
+  "active": false,
   "skill": "ultragoal",
   "keyword": "",
-  "phase": "planning",
+  "phase": "inactive",
   "activated_at": "2026-08-30T12:08:31.540Z",
-  "updated_at": "2026-08-30T12:08:31.540Z",
+  "updated_at": "2026-08-30T12:20:17.675Z",
   "source": "state-operations",
-  "active_skills": [
-    {
-      "skill": "ultragoal",
-      "phase": "planning",
-      "active": true,
-      "activated_at": "2026-08-30T12:08:31.540Z",
-      "updated_at": "2026-08-30T12:08:31.540Z"
-    }
-  ]
+  "active_skills": [],
+  "reconciled_at": "2026-08-30T12:20:17.675Z",
+  "reconciliation_reason": "stop_hook_session_state_terminal"
 }
