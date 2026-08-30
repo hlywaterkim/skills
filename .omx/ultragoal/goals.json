@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "createdAt": "2026-08-30T12:09:17.423Z",
+  "updatedAt": "2026-08-30T12:09:20.171Z",
+  "briefPath": ".omx/ultragoal/brief.md",
+  "goalsPath": ".omx/ultragoal/goals.json",
+  "ledgerPath": ".omx/ultragoal/ledger.jsonl",
+  "codexGoalMode": "aggregate",
+  "goals": [
+    {
+      "id": "G001-ux-skill-implementation",
+      "title": "UX skill implementation",
+      "objective": "Create the three files under ux-pain-point-audit exactly as specified in the approved PRD and test spec, including the ten extensible principles and all evidence, read-only URL, finding schema, ordering, and unsupported-claim guardrails.",
+      "status": "in_progress",
+      "attempt": 1,
+      "createdAt": "2026-08-30T12:09:17.423Z",
+      "updatedAt": "2026-08-30T12:09:20.171Z",
+      "startedAt": "2026-08-30T12:09:20.171Z"
+    },
+    {
+      "id": "G002-persona-skill-implementation",
+      "title": "Persona skill implementation",
+      "objective": "Create the three files under persona-interview-simulator exactly as specified in the approved PRD and test spec, including one-question generation, provenance, confirmation, roster gate, explicit selection, comparison opt-in, and simulation evidence boundaries.",
+      "status": "pending",
+      "attempt": 0,
+      "createdAt": "2026-08-30T12:09:17.423Z",
+      "updatedAt": "2026-08-30T12:09:17.423Z"
+    },
+    {
+      "id": "G003-integrated-verification",
+      "title": "Integrated verification",
+      "objective": "After both implementation lanes finish, run every structural command and the manual scenario matrix from the test spec, inspect independence and metadata/reference integrity, and report evidence or gaps without adding repository files.",
+      "status": "pending",
+      "attempt": 0,
+      "createdAt": "2026-08-30T12:09:17.423Z",
+      "updatedAt": "2026-08-30T12:09:17.423Z"
+    }
+  ],
+  "codexObjective": "Complete the durable ultragoal plan in .omx/ultragoal/goals.json, including later accepted/appended stories, under the original brief constraints; use .omx/ultragoal/ledger.jsonl as the audit trail.",
+  "activeGoalId": "G001-ux-skill-implementation"
+}

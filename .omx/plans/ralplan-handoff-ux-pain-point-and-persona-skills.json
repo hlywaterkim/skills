@@ -1,0 +1,25 @@
+{
+  "planning_artifacts": {
+    "prd": "/Users/hly/skills/.omx/plans/prd-ux-pain-point-and-persona-skills.md",
+    "test_spec": "/Users/hly/skills/.omx/plans/test-spec-ux-pain-point-and-persona-skills.md"
+  },
+  "ralplan_architect_review": {
+    "path": "/Users/hly/skills/.omx/plans/architect-review-ux-pain-point-and-persona-skills-v6.md",
+    "verdict": "APPROVE"
+  },
+  "ralplan_critic_review": {
+    "path": "/Users/hly/skills/.omx/plans/critic-review-ux-pain-point-and-persona-skills-v3.md",
+    "verdict": "APPROVE",
+    "after_architect_review": "/Users/hly/skills/.omx/plans/architect-review-ux-pain-point-and-persona-skills-v6.md"
+  },
+  "ralplan_consensus_gate": {
+    "complete": true,
+    "architect_before_critic": true,
+    "implementation_started": false
+  },
+  "recommended_execution": {
+    "default": "$ultragoal",
+    "parallel_option": "$team",
+    "single_owner_fallback": "$ralph"
+  }
+}

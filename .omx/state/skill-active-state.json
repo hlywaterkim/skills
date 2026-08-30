@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "active": true,
+  "skill": "ultragoal",
+  "keyword": "",
+  "phase": "planning",
+  "activated_at": "2026-08-30T12:08:31.540Z",
+  "updated_at": "2026-08-30T12:08:31.540Z",
+  "source": "state-operations",
+  "active_skills": [
+    {
+      "skill": "ultragoal",
+      "phase": "planning",
+      "active": true,
+      "activated_at": "2026-08-30T12:08:31.540Z",
+      "updated_at": "2026-08-30T12:08:31.540Z"
+    }
+  ]
+}
