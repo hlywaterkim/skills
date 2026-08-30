@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Pain-Point Audit"
+  short_description: "Audit input flows with traceable UX evidence"
+  default_prompt: "Use $ux-pain-point-audit to audit this input flow with traceable evidence and bounded recommendations."
