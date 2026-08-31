@@ -5,7 +5,7 @@ description: Audit forms and input flows from URLs, source code, screenshots, or
 
 # UX pain-point audit
 
-Audit an input experience such as a form, onboarding flow, search, configuration, checkout, or data-entry task. Read `references/principles.md` for the current principle pack before evaluating; it is guidance for this audit, not a runtime registry.
+Audit an input experience such as a form, onboarding flow, search, configuration, checkout, or data-entry task. Read `references/principles.md` before evaluating. It defines permitted evaluation bases and their evidence boundaries.
 
 ## 1. Establish scope and authority
 
@@ -27,7 +27,7 @@ Maintain a source inventory with stable IDs (`S1`, `S2`, ...). Use modality-spec
 
 Separate **observations** (directly visible/read), **inferences** (reasoned interpretations), **explicit assumptions**, and **unknowns**. Every inference cites source IDs and states its reasoning. Surface conflicts between URL, code, and screenshot observations instead of silently reconciling them. Do not claim unobserved rendering from code-only evidence or unobserved interaction/state from a screenshot.
 
-Use the built-in principles and any valid explicitly supplied entries from the reference. Map every finding to one named principle; use the most specific principle when entries overlap.
+Use only bases permitted by `references/principles.md`. Every finding needs one direct basis: a relevant Laws of UX law or a WCAG 2.2 success criterion. Cite its name and canonical URL. Use public ISO pages only for scope/context; never treat them as a finding-level clause or conformance test.
 
 ## 3. Produce findings
 
@@ -38,7 +38,7 @@ For each substantiated issue, emit:
 - source IDs and modality-specific locators;
 - observation versus inference (with reasoning and source citations);
 - affected user and task;
-- principle ID and name;
+- basis type (`laws-of-ux` or `wcag-2.2`), basis name, and canonical source URL;
 - impact;
 - ordinal severity (`high`, `medium`, or `low`);
 - evidence confidence (`high`, `medium`, or `low`);
@@ -46,7 +46,7 @@ For each substantiated issue, emit:
 - validation suggestion;
 - assumptions, conflicts, unknowns, and limitations.
 
-Severity means plausible task obstruction: **low** is friction without likely task failure, **medium** is material delay/confusion/recovery work, and **high** is plausible task blockage or failure. Confidence means evidence strength: **low** is assumption/indirect evidence, **medium** is partial or single-modality evidence, and **high** is direct or corroborated evidence. Do not infer rates or use false numeric precision.
+Severity means plausible task obstruction: **low** is friction without likely task failure, **medium** is material delay/confusion/recovery work, and **high** is plausible task blockage or failure. Confidence means evidence strength: **low** is assumption/indirect evidence, **medium** is partial or single-modality evidence, and **high** is direct or corroborated evidence. A Laws of UX basis supports a design hypothesis, not an observed outcome, causal effect, prevalence, or compliance claim. Do not infer rates or use false numeric precision.
 
 Order findings by severity descending (`high`, `medium`, `low`), then confidence descending (`high`, `medium`, `low`), then ascending numeric finding ID for exact ties. Keep recommendations proportionate to evidence and label validation work rather than presenting hypotheses as facts.
 
