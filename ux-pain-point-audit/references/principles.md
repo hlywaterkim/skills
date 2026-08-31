@@ -12,6 +12,8 @@ Source: [Laws of UX](https://lawsofux.com/).
   source evidence that connects the law to the finding.
 - State the law mechanism and the observed UI condition that matches it. If the
   connection cannot be stated without guessing, do not use that law.
+- In the final finding, add one Korean plain-language `원칙 설명` sentence that
+  connects this mechanism to the observed UI condition.
 - Treat a law as a design hypothesis. It does not prove user behavior,
   conversion, prevalence, or causal impact.
 - Do not select a law merely to support a preferred recommendation. For example,
@@ -28,6 +30,9 @@ Source: [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
   evidence.
 - Record `basis_type: wcag-2.2`, exact success criterion number and name,
   level, canonical W3C URL, and evidence locator.
+- In the final finding, add one Korean plain-language `원칙 설명` sentence that
+  states the expected accessible condition and the observed gap. It is not a
+  conformance claim.
 - Do not claim conformance, certification, or legal status from an audit unless
   supplied evidence supports that exact claim.
 

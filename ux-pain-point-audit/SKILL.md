@@ -19,13 +19,13 @@ Do not claim formal WCAG certification, legal/compliance status, conversion, sat
 
 ## 2. Build the evidence record
 
-Maintain a source inventory with stable IDs (`S1`, `S2`, ...). Use modality-specific locators:
+Maintain a source inventory with human-readable stable IDs (`출처 1`, `출처 2`, ...). Do not abbreviate source labels. Use modality-specific locators:
 
 - **URL:** URL, page/state, and selector or visible label.
 - **Code:** file and line, plus symbol/component when available.
 - **Screenshot:** image ID, region, and visible label.
 
-Separate **observations** (directly visible/read), **inferences** (reasoned interpretations), **explicit assumptions**, and **unknowns**. Every inference cites source IDs and states its reasoning. Surface conflicts between URL, code, and screenshot observations instead of silently reconciling them. Do not claim unobserved rendering from code-only evidence or unobserved interaction/state from a screenshot.
+Separate **observations** (directly visible/read), **inferences** (reasoned interpretations), **explicit assumptions**, and **unknowns**. Every inference cites its `출처 n` IDs and states its reasoning. Surface conflicts between URL, code, and screenshot observations instead of silently reconciling them. Do not claim unobserved rendering from code-only evidence or unobserved interaction/state from a screenshot.
 
 Use only bases permitted by `references/principles.md`. Every finding needs one direct basis: a relevant Laws of UX law or a WCAG 2.2 success criterion. Cite its name and canonical URL. Use public ISO pages only for scope/context; never treat them as a finding-level clause or conformance test.
 
@@ -35,10 +35,11 @@ For each substantiated issue, emit:
 
 - finding ID (`F1`, `F2`, ...), assigned monotonically at first substantiation and retained thereafter;
 - pain point;
-- source IDs and modality-specific locators;
+- `출처 n` IDs and modality-specific locators;
 - observation versus inference (with reasoning and source citations);
 - affected user and task;
 - basis type (`laws-of-ux` or `wcag-2.2`), basis name, and canonical source URL;
+- **원칙 설명:** one plain-language sentence that states the relevant law mechanism or WCAG expectation and connects it to the observed UI condition; this is not a claim of user outcome or formal conformance;
 - impact;
 - ordinal severity (`high`, `medium`, or `low`);
 - evidence confidence (`high`, `medium`, or `low`);
