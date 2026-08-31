@@ -31,26 +31,31 @@ Use only bases permitted by `references/principles.md`. Every finding needs one 
 
 ## 3. Produce findings
 
-For each substantiated issue, emit:
+Put every substantiated issue in one Markdown table under `발견된 페인 포인트`. One row is one pain point. Number rows `1`, `2`, ... under a `번호` column; never use abbreviated issue labels in the user-facing report.
 
-- finding ID (`F1`, `F2`, ...), assigned monotonically at first substantiation and retained thereafter;
-- pain point;
-- `출처 n` IDs and modality-specific locators;
-- observation versus inference (with reasoning and source citations);
-- affected user and task;
-- basis type (`laws-of-ux` or `wcag-2.2`), basis name, and canonical source URL;
-- **원칙 설명:** one plain-language sentence that states the relevant law mechanism or WCAG expectation and connects it to the observed UI condition; this is not a claim of user outcome or formal conformance;
-- impact;
-- ordinal severity (`high`, `medium`, or `low`);
-- evidence confidence (`high`, `medium`, or `low`);
-- recommendation;
-- validation suggestion;
-- assumptions, conflicts, unknowns, and limitations.
+Use this column order:
+
+| 번호 | 페인 포인트와 화면 근거 | UX 원칙 | 사용자 영향 | 우선순위·근거 강도 | 개선 방향과 확인 방법 |
+| --- | --- | --- | --- | --- | --- |
+
+Each row must include:
+
+- `페인 포인트와 화면 근거`: pain point, `출처 n` IDs, modality-specific locators, directly observed condition, and clearly marked interpretation when needed;
+- `UX 원칙`: `laws-of-ux` or `wcag-2.2`, basis name, canonical URL, and **원칙 설명** — one plain-language sentence connecting the law mechanism or WCAG expectation to the observed UI condition. It is not a claim of user outcome or formal conformance;
+- `사용자 영향`: affected user and task, impact, and material assumptions or unknowns;
+- `우선순위·근거 강도`: ordinal severity and evidence confidence in Korean;
+- `개선 방향과 확인 방법`: proportionate recommendation and validation suggestion.
 
 Severity means plausible task obstruction: **low** is friction without likely task failure, **medium** is material delay/confusion/recovery work, and **high** is plausible task blockage or failure. Confidence means evidence strength: **low** is assumption/indirect evidence, **medium** is partial or single-modality evidence, and **high** is direct or corroborated evidence. A Laws of UX basis supports a design hypothesis, not an observed outcome, causal effect, prevalence, or compliance claim. Do not infer rates or use false numeric precision.
 
-Order findings by severity descending (`high`, `medium`, `low`), then confidence descending (`high`, `medium`, `low`), then ascending numeric finding ID for exact ties. Keep recommendations proportionate to evidence and label validation work rather than presenting hypotheses as facts.
+Order table rows by severity descending (`high`, `medium`, `low`), then confidence descending (`high`, `medium`, `low`), then ascending `번호` for exact ties. Keep recommendations proportionate to evidence and label validation work rather than presenting hypotheses as facts.
 
-## 4. Final audit shape
+## 4. Write for people
 
-Return, in order: task/context and limitations; source inventory; observations; inferences with reasoning; conflicts/unknowns; prioritized findings; and a short validation plan. Keep supplied evidence distinct from your analysis. If there are no substantiated findings, say what was checked and what remains unknown rather than manufacturing issues.
+Write in the user's language. In Korean, use natural product-review language: short, direct sentences that name what is on screen and what a person may struggle with. Prefer `결과가 버튼에 가려져 읽기 어렵다` over abstract wording such as `정보 위계가 약화되어 인지 비용이 증가한다`.
+
+Keep evidence precise without exposing internal schema labels in the report. Use `화면 근거`, `UX 원칙`, `우선순위`, and `확인 방법`; do not print labels such as `basis_type`, `locator`, `severity`, or `inference`. State uncertainty plainly and once, rather than repeating stock caveats or machine-like phrasing. Do not use English abbreviations except where an official standard, URL, code, or exact UI label requires one.
+
+## 5. Final audit shape
+
+Return, in order: task/context and limitations; source inventory; `화면에서 확인한 것`; `이 화면으로 짐작할 수 있는 점`; `아직 확인하지 못한 점`; `발견된 페인 포인트`; and a short validation plan. Keep supplied evidence distinct from your analysis. If there are no substantiated findings, say what was checked and what remains unknown rather than manufacturing issues.
